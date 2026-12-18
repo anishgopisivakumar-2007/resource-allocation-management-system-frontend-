@@ -26,3 +26,11 @@
     "vite": "^8.4.0"
   }
 }
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://resource-allocation-management-system-ixia.onrender.com/api/:path*"
+    }
+  ]
+}
